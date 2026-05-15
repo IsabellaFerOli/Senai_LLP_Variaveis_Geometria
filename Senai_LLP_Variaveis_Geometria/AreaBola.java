@@ -11,7 +11,7 @@ double area;
 System.out.print("Digite o valor de raio");
 raio = sc.nextDouble();
 
-area = 4 * MAth.PI * Math.pow(raio, 2);
+area = 4 * Math.PI * Math.pow(raio, 2);
 
 }
     
